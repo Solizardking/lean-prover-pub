@@ -1,0 +1,5 @@
+name = "leanProverPub"
+defaultTargets = ["LeanProverPub"]
+
+[[lean_lib]]
+name = "LeanProverPub"
